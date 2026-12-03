@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+# never commit session data or roll artifacts
+*.jsonl
+hot.md
+stats.*.txt
+manifest.json
+rollback/
+slices/
+sessions.json
+*.lock

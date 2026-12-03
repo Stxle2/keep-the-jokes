@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "keep-the-jokes"
+version = "0.1.0"
+description = "Rolling compaction for Claude Code sessions: compact the tool work, keep the conversation verbatim."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Operating System :: POSIX",
+]
+
+[project.urls]
+Homepage = "https://github.com/Stxle2/keep-the-jokes"
+Repository = "https://github.com/Stxle2/keep-the-jokes"
+Issues = "https://github.com/Stxle2/keep-the-jokes/issues"
+Changelog = "https://github.com/Stxle2/keep-the-jokes/blob/main/CHANGELOG.md"
+
+[project.scripts]
+ktj-extract = "rolling_context.extract:main"
+ktj-roll = "rolling_context.roll:main"
+
+[tool.setuptools]
+packages = ["rolling_context"]
