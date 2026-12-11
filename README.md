@@ -18,10 +18,12 @@ These are single observations on our own sessions, not a benchmark. Your numbers
 |---|---|---|
 | Disposable test session, full roll | 119,659 native tokens | 28,856 (−76%) |
 | Long production session, supervised roll | 733,569 native tokens | 84,002 (−89%) |
+| Kýma field test, supervised OpenClaw roll | 848,172 native tokens | 77,177 (−91%) |
 
 - In the supervised roll, the whole verbatim dialogue (184 turns) fit in about 38k tokens. The rest of the context was tool work.
 - Recall, disposable test: 12 of 12 seeded facts recovered after the roll, and the running joke was still intact.
 - Recall, supervised roll: all probes passed (a title, an exact motto and a short anecdote from the conversation, asked on the rolled copy before the swap).
+- Kýma field test: 199 dialogue turns were restored and all three recall checks passed after the exact motto was restored from the original transcript. The copy was verified before the swap; the original transcript and OpenClaw session ID stayed unchanged.
 - Earlier observation: a context meter showed 986k tokens while the real context from the API usage fields was about 340k. Measure from usage records, not from a meter.
 
 "Native tokens" means the input of the latest assistant turn as reported by the API: input tokens plus cache read plus cache creation.
